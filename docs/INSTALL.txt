@@ -1,0 +1,23 @@
+RexKit and RexKit Helper
+
+RexKit 2 requires Apple silicon and macOS 26 or later. The main app is
+distributed through the Mac App Store. Screen capture and basic monitoring
+work without the helper.
+
+Upgrade the main app first. PulseBar 1.x cannot read from Helper 2.x.
+
+1. In RexKit 2 open Settings → System Monitor → RexKit Helper.
+   Choose Download Helper or Update Helper. Check the version under
+   https://github.com/monaco-io/RexKitHelper/releases
+   If the matching installer is unavailable, wait for its release.
+2. Disable and quit the old helper before upgrading. Keep only one copy.
+   If it is in /Applications, remove the disabled copy before using the
+   per-user installer.
+3. Open PulseBar-Helper.pkg in macOS Installer. The installer places
+   PulseBar Helper.app in ~/Applications. The visible name is RexKit Helper.
+4. Choose Open Helper, then Enable Helper. If prompted, approve the
+   background item in System Settings → General → Login Items & Extensions.
+5. To remove it, choose Disable Helper, quit it and move the app to Trash.
+
+Support and privacy
+https://github.com/monaco-io/RexKitHelper
