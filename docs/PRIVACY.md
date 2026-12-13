@@ -2,7 +2,7 @@
 
 Updated December 12, 2026 for the RexKit 2.0 preview
 
-RexKit is the new name of PulseBar. This document describes version 2.0 and the optional RexKit Helper. Earlier versions may behave differently, especially for public IP lookups.
+This policy covers RexKit 2.0 and the optional RexKit Helper. Earlier versions may behave differently, especially for public IP lookups.
 
 ## Screen capture and image editing
 
