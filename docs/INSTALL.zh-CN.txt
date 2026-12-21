@@ -5,14 +5,13 @@ RexKit 2 要求搭载 Apple 芯片的 Mac 和 macOS 26 或更高版本。
 
 请先升级主应用。PulseBar 1.x 无法读取 Helper 2.x 的数据。
 
-1. 在 RexKit 2 的「设置 → 系统监控 → RexKit Helper」中选择
-   「下载助手」或「更新助手」。已发布版本见
-   https://github.com/monaco-io/RexKitHelper/releases
-   对应版本尚未发布时，请等待匹配的安装包。
-2. 升级前先停用并退出旧助手。只保留一份。
-   原助手位于 /Applications 时，请先移除已停用的副本，再使用个人安装包。
-3. 打开 PulseBar-Helper.pkg，按 macOS 安装器提示完成安装。
-   安装位置为 ~/Applications/PulseBar Helper.app，显示名称为 RexKit Helper。
+1. 前往 https://github.com/monaco-io/RexKitHelper/releases 下载 RexKit-Helper.pkg。
+   在 RexKit 2.0.1 中也可前往「设置 → 系统监控 → RexKit Helper」，
+   选择「下载助手」或「更新助手」。
+2. 从 2.0.0 或更早版本升级时，请先停用并退出旧助手，再将其移到废纸篓。
+   检查 /Applications 和 ~/Applications。若显示同名，按 Command-I 核对版本和位置。
+3. 打开 RexKit-Helper.pkg。安装位置为 ~/Applications/RexKit Helper.app。
+   在访达按 Command-Shift-G，输入 ~/Applications 即可找到它。
 4. 点击「打开助手」，再选择「启用助手」。如需批准后台项目，
    请按系统提示在「系统设置 → 通用 → 登录项与扩展」中确认。
 5. 卸载前先停用并退出助手，再把它移到废纸篓。

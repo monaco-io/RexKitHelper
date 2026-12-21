@@ -13,7 +13,7 @@ The main app is distributed through the **Mac App Store**. Screen capture and ba
 | PulseBar 1.x | Keep your matching 1.x helper. Upgrade the main app before installing Helper 2. |
 | RexKit 2.x | Use Helper 2 with protocol 2 on Apple silicon and macOS 26 or later. |
 
-Only versions listed in [Releases](https://github.com/monaco-io/RexKitHelper/releases) are available for download. If there is no matching release, keep your existing installation. New Helper releases offer one free installer named `PulseBar-Helper.pkg`. Follow the [installation guide](docs/HELPER.md) to enable one copy for your macOS user.
+Only versions listed in [Releases](https://github.com/monaco-io/RexKitHelper/releases) are available for download. If there is no matching release, keep your existing installation. RexKit Helper 2.0.1 installs as `~/Applications/RexKit Helper.app` from `RexKit-Helper.pkg`. Follow the [installation guide](docs/HELPER.md) to enable one copy for your macOS user.
 
 ## Support
 

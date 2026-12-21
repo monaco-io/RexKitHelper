@@ -13,7 +13,7 @@ RexKit 把截屏和系统监控放在 Mac 菜单栏。按 **⌘⇧S** 选取窗�
 | PulseBar 1.x | 继续使用匹配的 1.x 助手。先升级主应用，再安装 Helper 2。 |
 | RexKit 2.x | 使用支持协议 v2 的 Helper 2。要求搭载 Apple 芯片的 Mac 和 macOS 26 或更新版本。 |
 
-请在 [Releases](https://github.com/monaco-io/RexKitHelper/releases) 查看已发布版本。找不到匹配版本时，请保留原有安装。新版助手提供一个免费的 `PulseBar-Helper.pkg` 安装包。按[安装指南](docs/INSTALL.zh-CN.txt)在当前用户下安装并启用一次即可。
+请在 [Releases](https://github.com/monaco-io/RexKitHelper/releases) 查看已发布版本。找不到匹配版本时，请保留原有安装。下载 `RexKit-Helper.pkg`，安装位置为 `~/Applications/RexKit Helper.app`。按[安装指南](docs/INSTALL.zh-CN.txt)在当前用户下安装并启用一次即可。
 
 ## 反馈问题
 

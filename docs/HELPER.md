@@ -6,9 +6,12 @@ RexKit 2 requires macOS 26 or later on Apple silicon. Install one optional helpe
 
 ## Installation
 
-1. In RexKit 2 open **Settings → System Monitor → RexKit Helper**. Choose **Download Helper** or **Update Helper**. Download only the matching `PulseBar-Helper.pkg`. If the matching version has not been released, wait for it before upgrading.
-2. Disable and quit your previous helper before upgrading. The per-user installer targets `~/Applications/PulseBar Helper.app`. If your existing copy is in `/Applications`, remove the disabled copy before using the per-user installer. Keep one copy.
-3. Choose **Open Helper** and **Enable Helper**. Allow it in System Settings → General → Login Items & Extensions if macOS requests approval. Once enabled, RexKit reconnects on its next sample.
+1. Download `RexKit-Helper.pkg` from [Releases](https://github.com/monaco-io/RexKitHelper/releases). In RexKit 2.0.1 you can also use **Settings → System Monitor → RexKit Helper → Download Helper** or **Update Helper**.
+2. If upgrading from 2.0.0 or earlier, open the previous helper, choose **Disable Helper**, quit it and move it to the Trash. Check both `/Applications` and `~/Applications`. An older copy can have the same Finder display name. Use **Get Info** to check its version and location.
+3. Run the installer. It places `RexKit Helper.app` in your personal Applications folder. In Finder press **Command-Shift-G** and enter `~/Applications`.
+4. Choose **Open Helper**, then **Enable Helper**. Approve the background item under **System Settings → General → Login Items & Extensions** if prompted. Check for **Helper connected**.
+
+If RexKit detects a second copy, use **Show Other Copy in Finder** to locate it. Keep the new copy in your personal Applications folder. After disabling and removing an old copy, re-enable the new one.
 
 Closing the registration window keeps the service enabled. To remove it, choose **Disable Helper**, quit the app and move that copy to Trash. To diagnose an issue, check the background item, the installed version and the app signature. A local ad-hoc main app cannot authenticate to the installed production service.
 

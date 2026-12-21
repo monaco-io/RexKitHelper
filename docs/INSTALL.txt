@@ -6,15 +6,15 @@ work without the helper.
 
 Upgrade the main app first. PulseBar 1.x cannot read from Helper 2.x.
 
-1. In RexKit 2 open Settings → System Monitor → RexKit Helper.
-   Choose Download Helper or Update Helper. Check the version under
+1. Download RexKit-Helper.pkg from
    https://github.com/monaco-io/RexKitHelper/releases
-   If the matching installer is unavailable, wait for its release.
-2. Disable and quit the old helper before upgrading. Keep only one copy.
-   If it is in /Applications, remove the disabled copy before using the
-   per-user installer.
-3. Open PulseBar-Helper.pkg in macOS Installer. The installer places
-   PulseBar Helper.app in ~/Applications. The visible name is RexKit Helper.
+   RexKit 2.0.1 also offers Download Helper or Update Helper under
+   Settings → System Monitor → RexKit Helper.
+2. Upgrading from 2.0.0 or earlier? Disable and quit the previous helper,
+   then move it to the Trash. Check both /Applications and ~/Applications.
+   Use Get Info to check the version if two copies have the same name.
+3. Run RexKit-Helper.pkg. The installed file is ~/Applications/RexKit Helper.app.
+   In Finder press Command-Shift-G and enter ~/Applications to locate it.
 4. Choose Open Helper, then Enable Helper. If prompted, approve the
    background item in System Settings → General → Login Items & Extensions.
 5. To remove it, choose Disable Helper, quit it and move the app to Trash.
